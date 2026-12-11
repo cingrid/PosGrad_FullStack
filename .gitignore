@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Dependências e arquivos gerados (cada subprojeto também tem o próprio .gitignore)
+node_modules/
+target/
+dist/
+
+# Variáveis de ambiente locais
+.env

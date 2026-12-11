@@ -8,3 +8,6 @@ dist/
 
 # Variáveis de ambiente locais
 .env
+
+# Documento de entrega do Moodle (não vai para o repositório)
+*_pd.PDF
